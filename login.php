@@ -60,7 +60,8 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             type="email"
             id="email"
             name="email"
-            value="<?= htmlspecialchars($email) ?>"
+            value="<?= htmlspecialchars($email, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8') ?>"
+            autocomplete="username"
         >
 
         <label for="password">Password:</label>
@@ -68,6 +69,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             type="password"
             id="password"
             name="password"
+            autocomplete="current-password"
         >
 
         <button type="submit">Login</button>
