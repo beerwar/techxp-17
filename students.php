@@ -44,7 +44,7 @@ function sortUrl(string $key, string $currentKey, string $currentDir, string $q)
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Students</title>
+  <title>Student Directory</title>
 </head>
 <body>
   <h1>Students</h1>
