@@ -17,7 +17,7 @@ if (!is_string($key) || !array_key_exists($key, $allowed)) {
 $col = $allowed[$key];
 $dir = ($_GET["dir"] ?? "") === "desc" ? "DESC" : "ASC";
 
-$q = $_GET["q"] ?? "";
+$q = $_GET["query"] ?? "";
 $q = is_string($q) ? trim($q) : "";
 
 $orderBy = "ORDER BY $col $dir";
