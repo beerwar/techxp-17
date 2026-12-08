@@ -44,7 +44,7 @@ function sortUrl(string $key, string $currentKey, string $currentDir, string $q)
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>Students</title>
+  <title>Student Directory</title>
 </head>
 <body>
   <h1>Students</h1>
@@ -55,7 +55,7 @@ function sortUrl(string $key, string $currentKey, string $currentDir, string $q)
 
   <form method="get">
     <input name="q" value="<?= htmlspecialchars($q) ?>" placeholder="Search by name">
-    <button>Search</button>
+    <button>Find students</button>
   </form>
 
   <p><a href="add-student.php">Add a student</a></p>
